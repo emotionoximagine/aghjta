@@ -1,0 +1,23 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# CLaaS MVP — Python 3.12+ recommended (runs on 3.10+)
+# Install with:  python3 -m pip install -r requirements.txt
+
+# --- Matching engine / routing layer ---
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+
+# --- Optional: Supabase mirror (engine works without it; needed to persist
+#     orders/trades to Postgres for the Next.js terminal) ---
+supabase>=2.0
+
+# --- Trading desk UI ---
+streamlit>=1.37        # >=1.37 required for st.fragment (1s auto-refresh)
+
+# --- Shared utilities ---
+requests>=2.31
+pandas>=2.1
+plotly>=5.19
+
+# --- Dev: engine regression suite (run: python -m pytest tests/ -v) ---
+pytest>=8.0
